@@ -1,0 +1,1090 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amro Mohamed Alzuber | Strategic Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#020812;
+  --bg2:#040f1e;
+  --bg3:#061428;
+  --blue:#00a8ff;
+  --cyan:#00e5ff;
+  --neon:#05ffa1;
+  --purple:#7c3aed;
+  --glass:rgba(0,168,255,0.06);
+  --glass2:rgba(255,255,255,0.04);
+  --border:rgba(0,168,255,0.2);
+  --border2:rgba(0,229,255,0.15);
+  --text:#e8f4ff;
+  --text2:#8ab4cc;
+  --text3:#4a7a99;
+  --glow:0 0 20px rgba(0,168,255,0.4),0 0 40px rgba(0,168,255,0.15);
+  --glow2:0 0 15px rgba(5,255,161,0.3);
+  --card-shadow:0 8px 32px rgba(0,0,0,0.6),inset 0 1px 0 rgba(255,255,255,0.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:'Inter',sans-serif;font-size:16px;
+  overflow-x:hidden;line-height:1.7;
+}
+body.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl}
+
+/* ─── CANVAS ─── */
+#bg-canvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:16px 40px;display:flex;align-items:center;justify-content:space-between;
+  backdrop-filter:blur(20px);background:rgba(2,8,18,0.85);
+  border-bottom:1px solid var(--border);
+  transition:all 0.3s;
+}
+.nav-logo{
+  font-family:'Orbitron',sans-serif;font-size:14px;font-weight:700;
+  color:var(--cyan);letter-spacing:3px;text-transform:uppercase;
+}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{
+  color:var(--text2);text-decoration:none;font-size:13px;font-weight:500;
+  letter-spacing:0.5px;transition:color 0.2s;text-transform:uppercase;
+}
+.nav-links a:hover{color:var(--cyan)}
+.nav-right{display:flex;align-items:center;gap:16px}
+
+/* Language Toggle */
+.lang-toggle{
+  display:flex;align-items:center;gap:8px;cursor:pointer;
+  background:var(--glass);border:1px solid var(--border);
+  border-radius:24px;padding:6px 14px;font-size:12px;font-weight:600;
+  color:var(--cyan);letter-spacing:1px;transition:all 0.2s;user-select:none;
+}
+.lang-toggle:hover{background:rgba(0,168,255,0.12);box-shadow:var(--glow)}
+.lang-dot{width:8px;height:8px;border-radius:50%;background:var(--neon);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+
+/* ─── HERO ─── */
+.hero{
+  position:relative;z-index:1;min-height:100vh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:100px 40px 60px;
+}
+.hero-inner{max-width:900px;animation:fadeUp 1s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(0,229,255,0.08);border:1px solid var(--border2);
+  border-radius:24px;padding:6px 18px;font-size:12px;color:var(--cyan);
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:28px;
+  animation:fadeUp 1s ease 0.1s both;
+}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--neon);animation:blink 1.5s infinite}
+.hero-name{
+  font-family:'Orbitron',sans-serif;font-size:clamp(36px,6vw,72px);
+  font-weight:900;line-height:1.1;margin-bottom:16px;
+  background:linear-gradient(135deg,#fff 0%,var(--cyan) 40%,var(--blue) 70%,var(--neon) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  text-shadow:none;animation:fadeUp 1s ease 0.2s both;
+  filter:drop-shadow(0 0 30px rgba(0,229,255,0.4));
+}
+.hero-title{
+  font-size:clamp(13px,2vw,16px);color:var(--text2);letter-spacing:3px;
+  text-transform:uppercase;margin-bottom:24px;animation:fadeUp 1s ease 0.3s both;
+}
+.hero-subtitle{
+  font-size:clamp(15px,2vw,18px);color:var(--text);max-width:640px;margin:0 auto 40px;
+  font-weight:300;line-height:1.8;animation:fadeUp 1s ease 0.4s both;
+}
+.hero-subtitle strong{color:var(--cyan)}
+.hero-cta{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  color:#000;padding:16px 36px;border-radius:50px;font-weight:700;
+  font-size:15px;text-decoration:none;letter-spacing:1px;
+  box-shadow:0 0 30px rgba(0,168,255,0.5),0 0 60px rgba(0,229,255,0.2);
+  transition:all 0.3s;animation:fadeUp 1s ease 0.5s both;border:none;cursor:pointer;
+}
+.hero-cta:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 0 50px rgba(0,168,255,0.7),0 0 80px rgba(0,229,255,0.3)}
+.hero-cta-arrow{font-size:18px;transition:transform 0.2s}
+.hero-cta:hover .hero-cta-arrow{transform:translateX(4px)}
+.hero-scroll{
+  position:absolute;bottom:30px;left:50%;transform:translateX(-50%);
+  color:var(--text3);font-size:12px;letter-spacing:2px;text-transform:uppercase;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  animation:fadeUp 1s ease 1s both;
+}
+.scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--cyan),transparent);animation:scrollPulse 2s ease-in-out infinite}
+@keyframes scrollPulse{0%,100%{opacity:0.3;transform:scaleY(1)}50%{opacity:1;transform:scaleY(1.2)}}
+
+/* ─── PROFILE AVATAR ─── */
+.hero-avatar{
+  width:130px;height:130px;border-radius:50%;margin:0 auto 28px;
+  background:linear-gradient(135deg,var(--bg3),var(--bg2));
+  border:2px solid var(--cyan);position:relative;overflow:hidden;
+  box-shadow:0 0 30px rgba(0,229,255,0.3),0 0 60px rgba(0,168,255,0.15);
+  animation:fadeUp 1s ease 0.15s both;
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-avatar::before{
+  content:'';position:absolute;inset:-2px;border-radius:50%;
+  background:conic-gradient(var(--cyan),var(--blue),var(--neon),var(--blue),var(--cyan));
+  animation:spin 4s linear infinite;z-index:-1;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.avatar-inner{
+  width:124px;height:124px;border-radius:50%;background:var(--bg2);
+  display:flex;align-items:center;justify-content:center;font-size:48px;
+  position:relative;z-index:1;
+}
+
+/* ─── SECTIONS ─── */
+section{position:relative;z-index:1;padding:100px 40px}
+.section-wrap{max-width:1100px;margin:0 auto}
+.section-label{
+  font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--neon);
+  margin-bottom:12px;font-weight:600;display:flex;align-items:center;gap:10px;
+}
+.section-label::before{content:'';width:30px;height:1px;background:var(--neon)}
+.section-title{
+  font-family:'Orbitron',sans-serif;font-size:clamp(26px,4vw,42px);
+  font-weight:700;line-height:1.2;margin-bottom:16px;
+  background:linear-gradient(135deg,#fff,var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.section-desc{font-size:17px;color:var(--text2);max-width:620px;line-height:1.8;margin-bottom:60px}
+
+/* ─── CARDS ─── */
+.glass-card{
+  background:var(--glass);backdrop-filter:blur(20px);
+  border:1px solid var(--border);border-radius:20px;padding:28px;
+  box-shadow:var(--card-shadow);transition:all 0.3s;position:relative;overflow:hidden;
+}
+.glass-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--cyan),transparent);
+  opacity:0.6;
+}
+.glass-card:hover{
+  border-color:rgba(0,229,255,0.35);
+  box-shadow:0 12px 40px rgba(0,0,0,0.7),0 0 20px rgba(0,168,255,0.15),inset 0 1px 0 rgba(255,255,255,0.08);
+  transform:translateY(-3px);
+}
+.card-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:rgba(0,168,255,0.12);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;font-size:22px;
+  margin-bottom:16px;box-shadow:0 0 15px rgba(0,168,255,0.2);
+}
+.card-title{font-size:17px;font-weight:600;color:var(--text);margin-bottom:8px}
+.card-text{font-size:14px;color:var(--text2);line-height:1.7}
+
+/* ─── GRIDS ─── */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+
+/* ─── SKILLS BARS ─── */
+.skill-item{margin-bottom:20px}
+.skill-header{display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;font-weight:500}
+.skill-pct{color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:12px}
+.skill-bar{height:4px;background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden}
+.skill-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width 1.2s ease;position:relative}
+.skill-fill::after{content:'';position:absolute;right:0;top:-2px;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+body.ar .skill-fill{background:linear-gradient(270deg,var(--blue),var(--cyan))}
+body.ar .skill-fill::after{right:auto;left:0}
+
+/* ─── VALUE PROP ─── */
+.value-card{
+  background:var(--glass);border:1px solid var(--border);border-radius:20px;
+  padding:32px;position:relative;overflow:hidden;transition:all 0.3s;
+}
+.value-card:hover{border-color:var(--cyan);transform:translateY(-4px);box-shadow:0 0 30px rgba(0,168,255,0.15)}
+.value-num{
+  font-family:'Orbitron',sans-serif;font-size:52px;font-weight:900;
+  color:var(--cyan);opacity:0.15;position:absolute;top:16px;right:20px;
+  line-height:1;
+}
+body.ar .value-num{right:auto;left:20px}
+.value-icon-big{font-size:36px;margin-bottom:16px}
+.value-card h3{font-size:19px;font-weight:600;margin-bottom:10px;color:var(--text)}
+.value-card p{font-size:14px;color:var(--text2);line-height:1.7}
+
+/* ─── TIMELINE ─── */
+.timeline{position:relative;padding-right:40px}
+body.ar .timeline{padding-right:0;padding-left:40px}
+.timeline::before{
+  content:'';position:absolute;right:0;top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom,var(--cyan),transparent);
+  opacity:0.4;
+}
+body.ar .timeline::before{right:auto;left:0}
+.timeline-item{position:relative;margin-bottom:40px;padding-right:28px}
+body.ar .timeline-item{padding-right:0;padding-left:28px}
+.timeline-item::before{
+  content:'';position:absolute;right:-5px;top:6px;width:10px;height:10px;
+  border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);
+}
+body.ar .timeline-item::before{right:auto;left:-5px}
+.timeline-label{font-size:11px;color:var(--neon);letter-spacing:2px;text-transform:uppercase;margin-bottom:6px}
+.timeline-title{font-size:17px;font-weight:600;margin-bottom:8px;color:var(--text)}
+.timeline-text{font-size:14px;color:var(--text2);line-height:1.7}
+
+/* ─── AI SECTION ─── */
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.ai-feature{
+  display:flex;gap:16px;padding:20px;
+  background:var(--glass2);border:1px solid rgba(255,255,255,0.05);border-radius:16px;
+  transition:all 0.3s;
+}
+.ai-feature:hover{background:var(--glass);border-color:var(--border)}
+.ai-feature-icon{
+  width:44px;height:44px;border-radius:12px;flex-shrink:0;
+  background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);
+  display:flex;align-items:center;justify-content:center;font-size:20px;
+}
+.ai-feature-text h4{font-size:15px;font-weight:600;margin-bottom:6px;color:var(--text)}
+.ai-feature-text p{font-size:13px;color:var(--text2);line-height:1.6}
+.ai-hero-visual{
+  background:var(--glass);border:1px solid var(--border);border-radius:20px;
+  padding:32px;text-align:center;position:relative;overflow:hidden;
+}
+.ai-circuit{
+  width:100%;height:200px;position:relative;margin-bottom:24px;
+}
+
+/* ─── FLOWCHART ─── */
+.flow-chart{display:flex;flex-direction:column;gap:0;align-items:center;padding:20px 0}
+.flow-step{
+  background:var(--glass);border:1px solid var(--border);border-radius:16px;
+  padding:18px 28px;width:100%;max-width:500px;display:flex;align-items:center;gap:16px;
+  transition:all 0.3s;position:relative;
+}
+.flow-step:hover{border-color:var(--cyan);box-shadow:0 0 20px rgba(0,168,255,0.1)}
+.flow-step-num{
+  width:36px;height:36px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Orbitron',sans-serif;font-size:13px;font-weight:700;color:#000;
+}
+.flow-step-content h4{font-size:15px;font-weight:600;color:var(--text);margin-bottom:3px}
+.flow-step-content p{font-size:13px;color:var(--text2)}
+.flow-arrow{
+  width:1px;height:32px;background:linear-gradient(to bottom,var(--cyan),rgba(0,229,255,0.2));
+  margin:0 auto;position:relative;
+}
+.flow-arrow::after{
+  content:'▼';position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);
+  font-size:10px;color:var(--cyan);
+}
+
+/* ─── IMPACT ─── */
+.impact-stat{
+  text-align:center;padding:36px 24px;
+  background:var(--glass);border:1px solid var(--border);border-radius:20px;
+  transition:all 0.3s;
+}
+.impact-stat:hover{border-color:var(--neon);box-shadow:var(--glow2)}
+.impact-num{
+  font-family:'Orbitron',sans-serif;font-size:clamp(36px,5vw,54px);font-weight:900;
+  background:linear-gradient(135deg,var(--neon),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  line-height:1;margin-bottom:8px;
+}
+.impact-label{font-size:14px;color:var(--text2);font-weight:500}
+
+/* ─── CLOSING ─── */
+.closing-section{
+  text-align:center;
+  background:radial-gradient(ellipse at center,rgba(0,168,255,0.06) 0%,transparent 70%);
+  border-top:1px solid var(--border);
+}
+.closing-message{
+  max-width:680px;margin:0 auto 48px;
+  font-size:18px;line-height:1.9;color:var(--text2);font-weight:300;
+}
+.closing-message strong{color:var(--cyan);font-weight:600}
+.contact-grid{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.contact-item{
+  display:flex;align-items:center;gap:10px;
+  background:var(--glass);border:1px solid var(--border);border-radius:50px;
+  padding:12px 24px;font-size:14px;color:var(--text2);transition:all 0.2s;
+}
+.contact-item:hover{border-color:var(--cyan);color:var(--cyan)}
+.contact-icon{font-size:16px}
+.signature{
+  margin-top:60px;font-family:'Orbitron',sans-serif;
+  font-size:13px;color:var(--text3);letter-spacing:3px;text-transform:uppercase;
+}
+.signature span{color:var(--cyan)}
+
+/* ─── DIVIDER ─── */
+.neon-divider{
+  width:100%;height:1px;
+  background:linear-gradient(90deg,transparent,var(--cyan),var(--neon),var(--cyan),transparent);
+  opacity:0.3;margin:0;
+}
+
+/* ─── REVEAL ANIMATIONS ─── */
+.reveal{opacity:0;transform:translateY(30px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(30px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.delay-1{transition-delay:0.1s}
+.delay-2{transition-delay:0.2s}
+.delay-3{transition-delay:0.3s}
+.delay-4{transition-delay:0.4s}
+.delay-5{transition-delay:0.5s}
+.delay-6{transition-delay:0.6s}
+
+/* ─── TAG PILLS ─── */
+.tag-group{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{
+  padding:5px 14px;border-radius:20px;font-size:12px;font-weight:500;
+  background:rgba(0,168,255,0.08);border:1px solid var(--border);
+  color:var(--cyan);letter-spacing:0.5px;
+}
+.tag-neon{background:rgba(5,255,161,0.06);border-color:rgba(5,255,161,0.2);color:var(--neon)}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--blue);border-radius:2px}
+
+/* ─── SECTION BG ACCENTS ─── */
+.bg-glow-blue{position:absolute;width:600px;height:600px;border-radius:50%;background:rgba(0,168,255,0.04);filter:blur(80px);pointer-events:none}
+.bg-glow-neon{position:absolute;width:400px;height:400px;border-radius:50%;background:rgba(5,255,161,0.03);filter:blur(80px);pointer-events:none}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:768px){
+  nav{padding:14px 20px}
+  .nav-links{display:none}
+  section{padding:70px 20px}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .ai-grid{grid-template-columns:1fr}
+  .hero{padding:80px 20px 60px}
+  .hero-name{font-size:32px}
+}
+
+/* ─── LANGUAGE SPECIFIC ─── */
+body.ar .section-label::before{display:none}
+body.ar .section-label::after{content:'';width:30px;height:1px;background:var(--neon)}
+body.ar .timeline{padding-right:0;padding-left:40px}
+body.ar .timeline::before{right:auto;left:0}
+body.ar .timeline-item{padding-right:0;padding-left:28px}
+body.ar .timeline-item::before{right:auto;left:-5px}
+
+/* ─── CAMERA SCAN ANIMATION ─── */
+@keyframes cameraScan{
+  0%{box-shadow:0 0 0 0 rgba(0,229,255,0.4)}
+  70%{box-shadow:0 0 0 20px rgba(0,229,255,0)}
+  100%{box-shadow:0 0 0 0 rgba(0,229,255,0)}
+}
+.cam-icon{animation:cameraScan 3s ease-in-out infinite}
+
+/* ─── NAV MOBILE ─── */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:22px;height:2px;background:var(--cyan);border-radius:1px;transition:all 0.3s}
+@media(max-width:768px){.hamburger{display:flex}}
+</style>
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-logo" data-en="ALZUBER.PRO" data-ar="الزبير.برو">ALZUBER.PRO</div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about" data-en="About" data-ar="عني">About</a></li>
+    <li><a href="#value" data-en="Value" data-ar="القيمة">Value</a></li>
+    <li><a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a></li>
+    <li><a href="#ai" data-en="AI & Automation" data-ar="الذكاء الاصطناعي">AI & Automation</a></li>
+    <li><a href="#methodology" data-en="Methodology" data-ar="المنهجية">Methodology</a></li>
+    <li><a href="#impact" data-en="Impact" data-ar="الأثر">Impact</a></li>
+    <li><a href="#closing" data-en="Contact" data-ar="التواصل">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-toggle" id="lang-btn" onclick="toggleLang()">
+      <div class="lang-dot"></div>
+      <span id="lang-label">العربية</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span data-en="Strategic Proposal · 2025" data-ar="مقترح استراتيجي · 2025">Strategic Proposal · 2025</span>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-inner">👨‍💼</div>
+    </div>
+    <h1 class="hero-name" data-en="Amro Mohamed Alzuber" data-ar="عمرو محمد الزبير">Amro Mohamed Alzuber</h1>
+    <p class="hero-title" data-en="IT Networking Engineer · Low Current Systems · Sales Engineering" data-ar="مهندس شبكات تقنية المعلومات · الأنظمة ذات التيار المنخفض · هندسة المبيعات">IT Networking Engineer · Low Current Systems · Sales Engineering</p>
+    <p class="hero-subtitle">
+      <span data-en="A strategic proposal for " data-ar="مقترح استراتيجي مقدم إلى ">A strategic proposal for </span>
+      <strong data-en="Mohamed Alajmi" data-ar="محمد العجمي">Mohamed Alajmi</strong>
+      <span data-en=" — demonstrating how my expertise in security systems, networking, and AI-powered workflows will accelerate your team's performance." data-ar=" — يوضح كيف ستُعجّل خبرتي في أنظمة الأمن والشبكات وسير العمل المدعومة بالذكاء الاصطناعي أداء فريقكم."> — demonstrating how my expertise in security systems, networking, and AI-powered workflows will accelerate your team's performance.</span>
+    </p>
+    <a href="#about" class="hero-cta">
+      <span data-en="View My Proposal" data-ar="عرض المقترح">View My Proposal</span>
+      <span class="hero-cta-arrow">→</span>
+    </a>
+  </div>
+  <div class="hero-scroll">
+    <span data-en="SCROLL" data-ar="انتقل">SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- ABOUT -->
+<section id="about" style="background:var(--bg2)">
+  <div class="bg-glow-blue" style="top:-100px;right:-100px;opacity:0.6"></div>
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="01 — About Me" data-ar="01 — عني">01 — About Me</span></div>
+      <h2 class="section-title" data-en="Who I Am &amp; What I Do" data-ar="من أنا وماذا أفعل">Who I Am &amp; What I Do</h2>
+      <p class="section-desc" data-en="A results-driven technical professional with deep expertise in IT infrastructure, security systems, and sales engineering — combining technical knowledge with business acumen." data-ar="متخصص تقني موجه نحو النتائج مع خبرة عميقة في البنية التحتية لتقنية المعلومات وأنظمة الأمن وهندسة المبيعات.">A results-driven technical professional with deep expertise in IT infrastructure, security systems, and sales engineering — combining technical knowledge with business acumen.</p>
+    </div>
+
+    <div class="grid-2" style="gap:40px;align-items:start">
+      <div>
+        <div class="glass-card reveal reveal-left" style="margin-bottom:20px">
+          <div class="card-icon cam-icon">🛡️</div>
+          <h3 class="card-title" data-en="Professional Summary" data-ar="الملخص المهني">Professional Summary</h3>
+          <p class="card-text" data-en="Experienced IT Networking and Low Current Systems professional with hands-on expertise in CCTV surveillance, Access Control systems, Fire Alarm systems, structured cabling, and network design. Proven track record in technical sales support, site supervision, and project delivery — now integrating AI-powered tools to modernize workflows and reporting." data-ar="متخصص متمرس في تقنية المعلومات والأنظمة ذات التيار المنخفض، مع خبرة عملية في أنظمة المراقبة والتحكم بالدخول وأنظمة إنذار الحريق والكابلات الهيكلية وتصميم الشبكات. سجل حافل في دعم المبيعات التقنية والإشراف على المواقع وتسليم المشاريع.">Experienced IT Networking and Low Current Systems professional with hands-on expertise in CCTV surveillance, Access Control, Fire Alarm systems, structured cabling, and network design. Proven track record in technical sales, site supervision, and project delivery — now integrating AI tools to modernize workflows.</p>
+        </div>
+
+        <div class="glass-card reveal reveal-left delay-2">
+          <div class="card-icon">🌐</div>
+          <h3 class="card-title" data-en="Core Domains" data-ar="المجالات الأساسية">Core Domains</h3>
+          <div class="tag-group">
+            <span class="tag" data-en="CCNA Networking" data-ar="شبكات CCNA">CCNA Networking</span>
+            <span class="tag" data-en="CCTV Systems" data-ar="أنظمة CCTV">CCTV Systems</span>
+            <span class="tag" data-en="Access Control" data-ar="التحكم بالدخول">Access Control</span>
+            <span class="tag" data-en="Fire Alarm" data-ar="إنذار الحريق">Fire Alarm</span>
+            <span class="tag" data-en="Sales Engineering" data-ar="هندسة المبيعات">Sales Engineering</span>
+            <span class="tag" data-en="Project Management" data-ar="إدارة المشاريع">Project Management</span>
+            <span class="tag-neon" data-en="AI Automation" data-ar="أتمتة الذكاء الاصطناعي">AI Automation</span>
+            <span class="tag-neon" data-en="Workflow Design" data-ar="تصميم سير العمل">Workflow Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-right delay-1">
+        <div class="glass-card">
+          <div class="card-icon">📊</div>
+          <h3 class="card-title" style="margin-bottom:24px" data-en="Technical Proficiency" data-ar="الكفاءة التقنية">Technical Proficiency</h3>
+          <div id="skills-container">
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="CCTV & Video Surveillance" data-ar="كاميرات المراقبة">CCTV & Video Surveillance</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="Access Control Systems" data-ar="أنظمة التحكم بالدخول">Access Control Systems</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="IT Networking (CCNA)" data-ar="شبكات تقنية المعلومات">IT Networking (CCNA)</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="Sales Engineering" data-ar="هندسة المبيعات">Sales Engineering</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="Project Supervision" data-ar="الإشراف على المشاريع">Project Supervision</span><span class="skill-pct">87%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="87"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span data-en="AI Tools & Automation" data-ar="أدوات الذكاء الاصطناعي">AI Tools & Automation</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- VALUE PROPOSITION -->
+<section id="value">
+  <div class="bg-glow-neon" style="bottom:-100px;left:-100px;opacity:0.7"></div>
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="02 — Value Proposition" data-ar="02 — مقترح القيمة">02 — Value Proposition</span></div>
+      <h2 class="section-title" data-en="What I Bring to Your Team" data-ar="ما الذي أقدمه لفريقكم">What I Bring to Your Team</h2>
+      <p class="section-desc" data-en="Four concrete pillars of measurable business value I deliver from day one." data-ar="أربع ركائز ملموسة من القيمة التجارية القابلة للقياس أقدمها من اليوم الأول.">Four concrete pillars of measurable business value I deliver from day one.</p>
+    </div>
+
+    <div class="grid-2" style="gap:20px">
+      <div class="value-card reveal delay-1">
+        <div class="value-num">01</div>
+        <div class="value-icon-big">⚡</div>
+        <h3 data-en="Faster Project Delivery" data-ar="تسليم مشاريع أسرع">Faster Project Delivery</h3>
+        <p data-en="My structured site-survey-to-delivery methodology, combined with AI-powered scheduling tools, reduces project timelines by up to 35% without compromising quality or compliance." data-ar="منهجيتي المنظمة من المسح الميداني حتى التسليم، مع أدوات الجدولة المدعومة بالذكاء الاصطناعي، تقلل الجداول الزمنية للمشاريع بنسبة تصل إلى 35%.">My structured site-survey-to-delivery methodology, combined with AI-powered scheduling tools, reduces project timelines by up to 35% without compromising quality.</p>
+      </div>
+
+      <div class="value-card reveal delay-2">
+        <div class="value-num">02</div>
+        <div class="value-icon-big">📉</div>
+        <h3 data-en="Reduced Operational Costs" data-ar="تخفيض التكاليف التشغيلية">Reduced Operational Costs</h3>
+        <p data-en="Accurate technical scoping and proper system sizing eliminate over-ordering and rework costs. My pre-sales engineering support ensures proposals are technically sound before commitment." data-ar="النطاق التقني الدقيق والتحديد الصحيح للأنظمة يلغي تكاليف الطلب الزائد وإعادة العمل. دعمي قبل البيع يضمن أن المقترحات متينة تقنياً.">Accurate technical scoping and proper system sizing eliminate over-ordering and rework costs. My pre-sales engineering support ensures technically sound proposals.</p>
+      </div>
+
+      <div class="value-card reveal delay-3">
+        <div class="value-num">03</div>
+        <div class="value-icon-big">📋</div>
+        <h3 data-en="Reporting Accuracy & Speed" data-ar="دقة التقارير وسرعتها">Reporting Accuracy & Speed</h3>
+        <p data-en="Automated Excel and Google Sheets dashboards deliver real-time project status to management — replacing manual, error-prone reports with AI-generated summaries and visual analytics." data-ar="لوحات معلومات Excel وGoogle Sheets الآلية تقدم حالة المشروع في الوقت الفعلي للإدارة — تستبدل التقارير اليدوية بملخصات يولدها الذكاء الاصطناعي.">Automated Excel/Google Sheets dashboards deliver real-time project status — replacing manual reports with AI-generated summaries and visual analytics.</p>
+      </div>
+
+      <div class="value-card reveal delay-4">
+        <div class="value-num">04</div>
+        <div class="value-icon-big">🎯</div>
+        <h3 data-en="Technical Sales Conversion" data-ar="تحويل المبيعات التقنية">Technical Sales Conversion</h3>
+        <p data-en="I bridge the gap between client needs and technical solutions — translating complex system requirements into clear proposals that close deals, backed by deep product knowledge and client trust." data-ar="أجسر الهوة بين احتياجات العملاء والحلول التقنية — أترجم متطلبات الأنظمة المعقدة إلى مقترحات واضحة تُغلق الصفقات.">I bridge the gap between client needs and technical solutions — translating complex requirements into clear proposals that close deals, backed by deep product knowledge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background:var(--bg2)">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="03 — Experience" data-ar="03 — الخبرة">03 — Experience</span></div>
+      <h2 class="section-title" data-en="Projects & Field Experience" data-ar="المشاريع والخبرة الميدانية">Projects & Field Experience</h2>
+      <p class="section-desc" data-en="A track record built through hands-on execution — from site surveys to final system handover." data-ar="سجل حافل بني من خلال التنفيذ العملي — من المسح الميداني حتى تسليم النظام النهائي.">A track record built through hands-on execution — from site surveys to final system handover.</p>
+    </div>
+
+    <div class="grid-2" style="gap:40px;align-items:start">
+      <div class="timeline reveal reveal-left">
+        <div class="timeline-item">
+          <div class="timeline-label" data-en="CCTV & Surveillance" data-ar="الكاميرات والمراقبة">CCTV & Surveillance</div>
+          <h4 class="timeline-title" data-en="Large-Scale Surveillance Systems" data-ar="أنظمة مراقبة واسعة النطاق">Large-Scale Surveillance Systems</h4>
+          <p class="timeline-text" data-en="Supervised installation and commissioning of IP camera networks covering commercial complexes, residential compounds, and industrial facilities. Managed NVR/DVR configuration, fiber backbone layout, and control room design." data-ar="أشرفت على تركيب وتشغيل شبكات كاميرات IP تغطي المجمعات التجارية والمجمعات السكنية والمنشآت الصناعية. أدرت إعداد NVR/DVR وتصميم غرفة التحكم.">Supervised installation and commissioning of IP camera networks covering commercial complexes, residential compounds, and industrial facilities. Managed NVR/DVR config and control room design.</p>
+          <div class="tag-group"><span class="tag">IP Cameras</span><span class="tag">NVR/DVR</span><span class="tag">Fiber Backbone</span></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label" data-en="Access Control" data-ar="التحكم بالدخول">Access Control</div>
+          <h4 class="timeline-title" data-en="Integrated Access Control Deployments" data-ar="نشر أنظمة التحكم بالدخول المتكاملة">Integrated Access Control Deployments</h4>
+          <p class="timeline-text" data-en="Designed and supervised deployment of card-reader and biometric access systems across multi-floor office buildings and gated communities, integrated with HR databases and visitor management platforms." data-ar="صممت وأشرفت على نشر أنظمة القارئات البطاقية وبصمة الإصبع عبر مبانٍ متعددة الطوابق ومجمعات سكنية.">Designed and supervised deployment of card-reader and biometric access systems across office buildings and gated communities, integrated with HR databases.</p>
+          <div class="tag-group"><span class="tag">Biometrics</span><span class="tag">RFID</span><span class="tag">Integration</span></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label" data-en="Fire Alarm" data-ar="إنذار الحريق">Fire Alarm</div>
+          <h4 class="timeline-title" data-en="Fire Detection & Alarm Systems" data-ar="أنظمة كشف الحريق والإنذار">Fire Detection & Alarm Systems</h4>
+          <p class="timeline-text" data-en="Coordinated installation of addressable fire alarm systems, smoke detectors, heat detectors, and manual call points across commercial and residential projects — ensuring NFPA and civil defense compliance." data-ar="نسقت تركيب أنظمة إنذار الحريق القابلة للعنونة وكاشفات الدخان ومكشفات الحرارة عبر مشاريع تجارية وسكنية.">Coordinated installation of addressable fire alarm systems across commercial and residential projects — ensuring NFPA and civil defense compliance.</p>
+          <div class="tag-group"><span class="tag">Addressable</span><span class="tag">NFPA</span><span class="tag">Compliance</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="grid-2" style="gap:16px">
+          <div class="glass-card reveal delay-1">
+            <div class="card-icon">🌐</div>
+            <h4 class="card-title" data-en="Network Infrastructure" data-ar="البنية التحتية للشبكات">Network Infrastructure</h4>
+            <p class="card-text" data-en="Structured cabling, switch configuration, VLAN design, and network documentation for enterprise environments." data-ar="الكابلات الهيكلية وإعداد المحولات وتصميم VLAN لبيئات المؤسسات.">Structured cabling, switch configuration, VLAN design, and network documentation for enterprise environments.</p>
+          </div>
+          <div class="glass-card reveal delay-2">
+            <div class="card-icon">💼</div>
+            <h4 class="card-title" data-en="Technical Sales" data-ar="المبيعات التقنية">Technical Sales</h4>
+            <p class="card-text" data-en="Produced BOQ documentation, technical proposals, and system design presentations for clients across government and private sectors." data-ar="أنتجت وثائق BOQ والمقترحات التقنية وعروض تصميم الأنظمة للعملاء في القطاعين الحكومي والخاص.">Produced BOQ documentation, technical proposals, and system design presentations for clients across government and private sectors.</p>
+          </div>
+          <div class="glass-card reveal delay-3">
+            <div class="card-icon">📐</div>
+            <h4 class="card-title" data-en="System Design" data-ar="تصميم الأنظمة">System Design</h4>
+            <p class="card-text" data-en="Created detailed as-built drawings, network topologies, and system architecture documentation using AutoCAD and Visio." data-ar="أنشأت رسومات تفصيلية وطبولوجيات الشبكات ووثائق معمارية للأنظمة باستخدام AutoCAD وVisio.">Created as-built drawings, network topologies, and system architecture documentation using AutoCAD and Visio.</p>
+          </div>
+          <div class="glass-card reveal delay-4">
+            <div class="card-icon">🔧</div>
+            <h4 class="card-title" data-en="Site Supervision" data-ar="الإشراف الميداني">Site Supervision</h4>
+            <p class="card-text" data-en="On-site coordination of subcontractors, material delivery tracking, daily progress reports, and punch-list management to ensure on-time delivery." data-ar="التنسيق الميداني مع المقاولين الفرعيين وتتبع التسليم اليومي وإدارة قوائم الأعمال.">On-site coordination of subcontractors, material delivery, daily progress reports, and punch-list management for on-time delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- AI & AUTOMATION -->
+<section id="ai">
+  <div class="bg-glow-blue" style="top:50%;left:50%;transform:translate(-50%,-50%);opacity:0.5"></div>
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="04 — AI & Automation" data-ar="04 — الذكاء الاصطناعي والأتمتة">04 — AI & Automation</span></div>
+      <h2 class="section-title" data-en="Intelligence-Powered Operations" data-ar="عمليات مدعومة بالذكاء">Intelligence-Powered Operations</h2>
+      <p class="section-desc" data-en="I leverage cutting-edge AI tools to transform manual, time-consuming processes into intelligent automated workflows." data-ar="أستفيد من أدوات الذكاء الاصطناعي المتطورة لتحويل العمليات اليدوية المستهلكة للوقت إلى سير عمل آلي ذكي.">I leverage cutting-edge AI tools to transform manual, time-consuming processes into intelligent automated workflows.</p>
+    </div>
+
+    <div class="ai-grid">
+      <div>
+        <div class="ai-feature reveal delay-1" style="margin-bottom:12px">
+          <div class="ai-feature-icon">🤖</div>
+          <div class="ai-feature-text">
+            <h4 data-en="ChatGPT / Claude Integration" data-ar="تكامل ChatGPT / Claude">ChatGPT / Claude Integration</h4>
+            <p data-en="Use AI assistants to generate professional client reports, technical documentation, RFP responses, and proposal drafts in minutes instead of hours." data-ar="استخدام مساعدي الذكاء الاصطناعي لإنشاء تقارير العملاء المهنية والوثائق التقنية وردود طلبات المقترحات في دقائق.">Use AI assistants to generate professional client reports, technical documentation, RFP responses, and proposal drafts in minutes instead of hours.</p>
+          </div>
+        </div>
+        <div class="ai-feature reveal delay-2" style="margin-bottom:12px">
+          <div class="ai-feature-icon">📊</div>
+          <div class="ai-feature-text">
+            <h4 data-en="Excel / Sheets Automation" data-ar="أتمتة Excel / Sheets">Excel / Sheets Automation</h4>
+            <p data-en="Custom macro-driven dashboards that auto-calculate project costs, track milestones, generate progress reports, and alert management to delays in real time." data-ar="لوحات معلومات مدعومة بالماكرو تحسب تلقائياً تكاليف المشاريع وتتبع المعالم وتولد تقارير التقدم.">Custom macro-driven dashboards that auto-calculate project costs, track milestones, generate progress reports, and alert management to delays in real time.</p>
+          </div>
+        </div>
+        <div class="ai-feature reveal delay-3" style="margin-bottom:12px">
+          <div class="ai-feature-icon">🔄</div>
+          <div class="ai-feature-text">
+            <h4 data-en="Workflow Automation" data-ar="أتمتة سير العمل">Workflow Automation</h4>
+            <p data-en="Automated task routing, email notifications, approval chains, and status updates using tools like Zapier, Make (Integromat), and Power Automate." data-ar="توجيه المهام الآلي وإشعارات البريد الإلكتروني وسلاسل الموافقة وتحديثات الحالة باستخدام Zapier وMake وPower Automate.">Automated task routing, email notifications, approval chains, and status updates using Zapier, Make, and Power Automate.</p>
+          </div>
+        </div>
+        <div class="ai-feature reveal delay-4">
+          <div class="ai-feature-icon">📈</div>
+          <div class="ai-feature-text">
+            <h4 data-en="Decision Support Systems" data-ar="أنظمة دعم القرار">Decision Support Systems</h4>
+            <p data-en="AI-enhanced analytics dashboards that turn raw project data into actionable insights — helping management make faster, data-driven decisions on resource allocation and risk management." data-ar="لوحات تحليلات معززة بالذكاء الاصطناعي تحوّل بيانات المشروع الخام إلى رؤى قابلة للتنفيذ.">AI-enhanced analytics that turn raw project data into actionable insights — helping management make faster, data-driven decisions on resource allocation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-right delay-2">
+        <div class="ai-hero-visual">
+          <div class="card-icon" style="margin:0 auto 20px;width:64px;height:64px;border-radius:50%;background:rgba(124,58,237,0.15);border-color:rgba(124,58,237,0.4);font-size:28px">🧠</div>
+          <h3 style="font-family:'Orbitron',sans-serif;font-size:18px;margin-bottom:16px;color:var(--text)" data-en="AI-Enhanced Workflow" data-ar="سير عمل معزز بالذكاء الاصطناعي">AI-Enhanced Workflow</h3>
+          <div id="ai-terminal" style="background:#020812;border:1px solid rgba(5,255,161,0.2);border-radius:12px;padding:20px;text-align:left;font-family:monospace;font-size:13px;line-height:1.8">
+            <div style="color:var(--neon)">$ AI workflow active...</div>
+            <div style="color:var(--text2)" id="terminal-lines"></div>
+          </div>
+          <div class="tag-group" style="justify-content:center;margin-top:20px">
+            <span class="tag-neon">ChatGPT</span>
+            <span class="tag-neon">Claude AI</span>
+            <span class="tag-neon">Power BI</span>
+            <span class="tag-neon">Make.com</span>
+            <span class="tag-neon">Zapier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- METHODOLOGY -->
+<section id="methodology" style="background:var(--bg2)">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="05 — Work Methodology" data-ar="05 — منهجية العمل">05 — Work Methodology</span></div>
+      <h2 class="section-title" data-en="How I Execute Projects" data-ar="كيف أُنفّذ المشاريع">How I Execute Projects</h2>
+      <p class="section-desc" data-en="A structured, repeatable methodology that ensures consistent quality and on-time delivery across every project." data-ar="منهجية منظمة وقابلة للتكرار تضمن الجودة المتسقة والتسليم في الوقت المحدد عبر كل مشروع.">A structured, repeatable methodology that ensures consistent quality and on-time delivery across every project.</p>
+    </div>
+
+    <div class="flow-chart" id="flow-chart">
+      <div class="flow-step reveal delay-1">
+        <div class="flow-step-num">01</div>
+        <div class="flow-step-content">
+          <h4 data-en="Project Intake & Briefing" data-ar="استلام المشروع والإحاطة">Project Intake & Briefing</h4>
+          <p data-en="Review client requirements, scope documentation, and technical specs. Define deliverables and KPIs." data-ar="مراجعة متطلبات العميل ووثائق النطاق والمواصفات التقنية. تحديد المخرجات ومؤشرات الأداء.">Review client requirements, scope documentation, and technical specs. Define deliverables and KPIs.</p>
+        </div>
+      </div>
+      <div class="flow-arrow"></div>
+      <div class="flow-step reveal delay-2">
+        <div class="flow-step-num">02</div>
+        <div class="flow-step-content">
+          <h4 data-en="Site Survey & Assessment" data-ar="المسح الميداني والتقييم">Site Survey & Assessment</h4>
+          <p data-en="Physical inspection of premises, infrastructure mapping, conduit routing analysis, and risk identification." data-ar="الفحص المادي للمبنى ورسم خرائط البنية التحتية وتحليل مسارات القنوات وتحديد المخاطر.">Physical inspection, infrastructure mapping, conduit routing analysis, and risk identification.</p>
+        </div>
+      </div>
+      <div class="flow-arrow"></div>
+      <div class="flow-step reveal delay-3">
+        <div class="flow-step-num">03</div>
+        <div class="flow-step-content">
+          <h4 data-en="System Design & Planning" data-ar="تصميم النظام والتخطيط">System Design & Planning</h4>
+          <p data-en="Create detailed layout drawings, BOQ, equipment schedules, and project timeline using AI-assisted planning tools." data-ar="إنشاء رسومات التخطيط التفصيلية وجدول الكميات وجداول المعدات والجدول الزمني للمشروع.">Create detailed layout drawings, BOQ, equipment schedules, and project timeline using AI-assisted planning tools.</p>
+        </div>
+      </div>
+      <div class="flow-arrow"></div>
+      <div class="flow-step reveal delay-4">
+        <div class="flow-step-num">04</div>
+        <div class="flow-step-content">
+          <h4 data-en="Execution & Site Supervision" data-ar="التنفيذ والإشراف الميداني">Execution & Site Supervision</h4>
+          <p data-en="Direct on-site coordination of installation teams, daily progress tracking, material management, and quality control checkpoints." data-ar="التنسيق المباشر لفرق التركيب وتتبع التقدم اليومي وإدارة المواد ونقاط مراقبة الجودة.">Direct on-site coordination of installation teams, daily progress tracking, material management, and quality control.</p>
+        </div>
+      </div>
+      <div class="flow-arrow"></div>
+      <div class="flow-step reveal delay-5">
+        <div class="flow-step-num">05</div>
+        <div class="flow-step-content">
+          <h4 data-en="AI-Powered Reporting" data-ar="التقارير المدعومة بالذكاء الاصطناعي">AI-Powered Reporting</h4>
+          <p data-en="Automated weekly and milestone reports generated from live data — sent to management with visual dashboards and variance analysis." data-ar="تقارير أسبوعية ومرحلية آلية مولّدة من البيانات الحية — ترسل للإدارة مع لوحات معلومات بصرية.">Automated weekly and milestone reports generated from live data — delivered to management with visual dashboards and variance analysis.</p>
+        </div>
+      </div>
+      <div class="flow-arrow"></div>
+      <div class="flow-step reveal delay-6">
+        <div class="flow-step-num">06</div>
+        <div class="flow-step-content">
+          <h4 data-en="Testing, Handover & Documentation" data-ar="الاختبار والتسليم والتوثيق">Testing, Handover & Documentation</h4>
+          <p data-en="Full system commissioning, client acceptance testing, as-built documentation delivery, and post-handover support planning." data-ar="تشغيل كامل للنظام واختبار قبول العميل وتسليم وثائق التنفيذ الفعلي وتخطيط دعم ما بعد التسليم.">Full system commissioning, client acceptance testing, as-built documentation delivery, and post-handover support planning.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="bg-glow-neon" style="top:-50px;right:-100px"></div>
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label"><span data-en="06 — Impact" data-ar="06 — الأثر">06 — Impact</span></div>
+      <h2 class="section-title" data-en="Measurable Business Impact" data-ar="أثر تجاري قابل للقياس">Measurable Business Impact</h2>
+      <p class="section-desc" data-en="Concrete, quantifiable improvements my involvement delivers to any project or organization." data-ar="تحسينات ملموسة وقابلة للقياس تحققها مشاركتي في أي مشروع أو منظمة.">Concrete, quantifiable improvements my involvement delivers to any project or organization.</p>
+    </div>
+
+    <div class="grid-4 reveal">
+      <div class="impact-stat delay-1">
+        <div class="impact-num" data-target="40">0%</div>
+        <div class="impact-label" data-en="Faster Report Generation" data-ar="تسريع إنشاء التقارير">Faster Report Generation</div>
+      </div>
+      <div class="impact-stat delay-2">
+        <div class="impact-num" data-target="35">0%</div>
+        <div class="impact-label" data-en="Reduction in Project Delays" data-ar="تقليل تأخيرات المشاريع">Reduction in Project Delays</div>
+      </div>
+      <div class="impact-stat delay-3">
+        <div class="impact-num" data-target="90">0%</div>
+        <div class="impact-label" data-en="Documentation Accuracy" data-ar="دقة التوثيق">Documentation Accuracy</div>
+      </div>
+      <div class="impact-stat delay-4">
+        <div class="impact-num" data-target="25">0%</div>
+        <div class="impact-label" data-en="Cost Savings via Better Scoping" data-ar="توفير التكاليف بالتحديد الأفضل">Cost Savings via Better Scoping</div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:24px">
+      <div class="glass-card reveal delay-1">
+        <div class="card-icon">🎯</div>
+        <h4 class="card-title" data-en="Precision Pre-Sales Engineering" data-ar="هندسة ما قبل البيع الدقيقة">Precision Pre-Sales Engineering</h4>
+        <p class="card-text" data-en="Technically accurate proposals that match client expectations, reducing costly change orders and scope creep after contract award." data-ar="مقترحات تقنية دقيقة تتطابق مع توقعات العميل، مما يقلل أوامر التغيير المكلفة بعد منح العقد.">Technically accurate proposals that match client expectations, reducing costly change orders and scope creep after contract award.</p>
+      </div>
+      <div class="glass-card reveal delay-2">
+        <div class="card-icon">📡</div>
+        <h4 class="card-title" data-en="Real-Time Project Visibility" data-ar="رؤية المشروع في الوقت الفعلي">Real-Time Project Visibility</h4>
+        <p class="card-text" data-en="Automated dashboards give management 24/7 visibility into project health — flagging risks before they become problems." data-ar="لوحات معلومات آلية تمنح الإدارة رؤية على مدار الساعة لصحة المشروع — ترصد المخاطر قبل أن تصبح مشكلات.">Automated dashboards give management 24/7 visibility into project health — flagging risks before they become problems.</p>
+      </div>
+      <div class="glass-card reveal delay-3">
+        <div class="card-icon">🤝</div>
+        <h4 class="card-title" data-en="Client Trust & Retention" data-ar="ثقة العملاء والاحتفاظ بهم">Client Trust & Retention</h4>
+        <p class="card-text" data-en="Professional documentation, clear communication, and consistent delivery build the client relationships that generate repeat business and referrals." data-ar="التوثيق المهني والتواصل الواضح والتسليم المتسق تبني علاقات العملاء التي تولد أعمالاً متكررة وإحالات.">Professional documentation, clear communication, and consistent delivery build client relationships that generate repeat business and referrals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- CLOSING -->
+<section id="closing" class="closing-section">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label" style="justify-content:center"><span data-en="07 — A Message for You" data-ar="07 — رسالة إليك">07 — A Message for You</span></div>
+      <h2 class="section-title" style="text-align:center" data-en="Dear Mohamed Alajmi," data-ar="عزيزي محمد العجمي،">Dear Mohamed Alajmi,</h2>
+    </div>
+
+    <p class="closing-message reveal delay-1">
+      <span data-en='This website is not just a CV — it is a ' data-ar='هذا الموقع ليس مجرد سيرة ذاتية — إنه '>This website is not just a CV — it is a </span>
+      <strong data-en="strategic commitment" data-ar="التزام استراتيجي">strategic commitment</strong>
+      <span data-en=". I am ready to bring technical depth, structured execution, and AI-powered efficiency to your organization from day one. My goal is not just to fill a role — it is to " data-ar=". أنا مستعد لإحضار العمق التقني والتنفيذ المنظم والكفاءة المدعومة بالذكاء الاصطناعي إلى مؤسستكم من اليوم الأول. هدفي ليس فقط شغل دور — بل "
+      >. I am ready to bring technical depth, structured execution, and AI-powered efficiency to your organization from day one. My goal is not just to fill a role — it is to </span>
+      <strong data-en="elevate the team's capability" data-ar="رفع قدرات الفريق">elevate the team's capability</strong>
+      <span data-en=" and directly contribute to winning more projects, delivering them better, and building a reputation for excellence." data-ar=" والمساهمة المباشرة في الفوز بمزيد من المشاريع وتسليمها بشكل أفضل وبناء سمعة التميز."
+      > and directly contribute to winning more projects, delivering them better, and building a reputation for excellence.</span>
+    </p>
+
+    <div style="text-align:center" class="reveal delay-2">
+      <a href="mailto:amro.alzuber@email.com" class="hero-cta" style="display:inline-flex">
+        <span data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</span>
+        <span class="hero-cta-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="contact-grid reveal delay-3">
+      <div class="contact-item">
+        <span class="contact-icon">📧</span>
+        <span>amro.alzuber@email.com</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📱</span>
+        <span data-en="+966 5XX XXX XXXX" data-ar="+٩٦٦ ٥XX XXX XXXX">+966 5XX XXX XXXX</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">💼</span>
+        <span>LinkedIn Profile</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📍</span>
+        <span data-en="Saudi Arabia" data-ar="المملكة العربية السعودية">Saudi Arabia</span>
+      </div>
+    </div>
+
+    <div class="signature reveal delay-4">
+      <span data-en="Prepared by " data-ar="أُعدّ بواسطة ">Prepared by </span>
+      <span data-en="Amro Mohamed Alzuber" data-ar="عمرو محمد الزبير">Amro Mohamed Alzuber</span>
+      &nbsp;·&nbsp;
+      <span data-en="Strategic Proposal · 2025" data-ar="مقترح استراتيجي · 2025">Strategic Proposal · 2025</span>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ══════════════════════════════════════
+   THREE.JS BACKGROUND
+══════════════════════════════════════ */
+const canvas = document.getElementById('bg-canvas');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.setClearColor(0x020812, 1);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(70, window.innerWidth/window.innerHeight, 0.1, 1000);
+camera.position.z = 30;
+
+// Particles
+const particleCount = 180;
+const positions = new Float32Array(particleCount * 3);
+const particleVels = [];
+for(let i=0;i<particleCount;i++){
+  positions[i*3]   = (Math.random()-0.5)*120;
+  positions[i*3+1] = (Math.random()-0.5)*80;
+  positions[i*3+2] = (Math.random()-0.5)*60;
+  particleVels.push({x:(Math.random()-0.5)*0.02,y:(Math.random()-0.5)*0.02,z:(Math.random()-0.5)*0.01});
+}
+const particleGeo = new THREE.BufferGeometry();
+particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+const particleMat = new THREE.PointsMaterial({color:0x00a8ff, size:0.35, transparent:true, opacity:0.7, sizeAttenuation:true});
+const particles = new THREE.Points(particleGeo, particleMat);
+scene.add(particles);
+
+// Connection lines between nearby particles
+const lineMat = new THREE.LineBasicMaterial({color:0x00a8ff, transparent:true, opacity:0.08});
+const lineGroup = new THREE.Group();
+scene.add(lineGroup);
+
+function updateLines(){
+  while(lineGroup.children.length) lineGroup.remove(lineGroup.children[0]);
+  const pos = particleGeo.attributes.position.array;
+  const maxDist = 18;
+  for(let i=0;i<particleCount;i++){
+    for(let j=i+1;j<particleCount;j++){
+      const dx = pos[i*3]-pos[j*3], dy = pos[i*3+1]-pos[j*3+1], dz = pos[i*3+2]-pos[j*3+2];
+      const d = Math.sqrt(dx*dx+dy*dy+dz*dz);
+      if(d < maxDist){
+        const geo = new THREE.BufferGeometry().setFromPoints([
+          new THREE.Vector3(pos[i*3],pos[i*3+1],pos[i*3+2]),
+          new THREE.Vector3(pos[j*3],pos[j*3+1],pos[j*3+2])
+        ]);
+        const mat = new THREE.LineBasicMaterial({color:0x00a8ff, transparent:true, opacity:0.06*(1-d/maxDist)});
+        lineGroup.add(new THREE.Line(geo, mat));
+      }
+    }
+  }
+}
+
+// Camera nodes (hex shapes)
+const camGeometry = new THREE.OctahedronGeometry(0.4, 0);
+const camMat = new THREE.MeshBasicMaterial({color:0x00e5ff, wireframe:true, transparent:true, opacity:0.5});
+const cams = [];
+for(let i=0;i<8;i++){
+  const cam = new THREE.Mesh(camGeometry, camMat.clone());
+  cam.position.set((Math.random()-0.5)*80, (Math.random()-0.5)*50, (Math.random()-0.5)*30);
+  cam.userData = {speed: 0.003 + Math.random()*0.005, phase: Math.random()*Math.PI*2};
+  scene.add(cam);
+  cams.push(cam);
+}
+
+// Scanning rings
+const ringGeo = new THREE.RingGeometry(1, 1.1, 32);
+const ringMat = new THREE.MeshBasicMaterial({color:0x05ffa1, side:THREE.DoubleSide, transparent:true, opacity:0.3});
+const rings = [];
+for(let i=0;i<4;i++){
+  const ring = new THREE.Mesh(ringGeo, ringMat.clone());
+  ring.position.set((Math.random()-0.5)*60, (Math.random()-0.5)*40, (Math.random()-0.5)*20);
+  ring.userData = {phase: Math.random()*Math.PI*2, speed: 0.5+Math.random()};
+  scene.add(ring);
+  rings.push(ring);
+}
+
+let lineUpdateTimer = 0;
+const clock = new THREE.Clock();
+let mouseX=0, mouseY=0;
+document.addEventListener('mousemove',(e)=>{
+  mouseX = (e.clientX/window.innerWidth-0.5)*0.5;
+  mouseY = (e.clientY/window.innerHeight-0.5)*0.5;
+});
+
+function animate(){
+  requestAnimationFrame(animate);
+  const t = clock.getElapsedTime();
+  const pos = particleGeo.attributes.position.array;
+  for(let i=0;i<particleCount;i++){
+    pos[i*3]   += particleVels[i].x;
+    pos[i*3+1] += particleVels[i].y;
+    pos[i*3+2] += particleVels[i].z;
+    if(Math.abs(pos[i*3])>60) particleVels[i].x*=-1;
+    if(Math.abs(pos[i*3+1])>40) particleVels[i].y*=-1;
+    if(Math.abs(pos[i*3+2])>30) particleVels[i].z*=-1;
+  }
+  particleGeo.attributes.position.needsUpdate = true;
+  lineUpdateTimer += clock.getDelta();
+  if(lineUpdateTimer > 0.3){ updateLines(); lineUpdateTimer=0; }
+  cams.forEach(c=>{
+    c.rotation.x = t * c.userData.speed;
+    c.rotation.y = t * c.userData.speed * 1.3;
+    c.position.y += Math.sin(t * 0.3 + c.userData.phase) * 0.005;
+  });
+  rings.forEach(r=>{
+    const scale = 1 + 2*((t * r.userData.speed + r.userData.phase) % 3) / 3;
+    r.scale.set(scale, scale, 1);
+    r.material.opacity = 0.4 * (1 - (scale-1)/2);
+    r.rotation.z = t * 0.2;
+  });
+  particles.rotation.y = t * 0.008 + mouseX * 0.5;
+  particles.rotation.x = mouseY * 0.3;
+  camera.position.x += (mouseX * 5 - camera.position.x) * 0.03;
+  camera.position.y += (-mouseY * 5 - camera.position.y) * 0.03;
+  camera.lookAt(0,0,0);
+  renderer.render(scene, camera);
+}
+animate();
+updateLines();
+
+window.addEventListener('resize',()=>{
+  camera.aspect = window.innerWidth/window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+/* ══════════════════════════════════════
+   LANGUAGE TOGGLE
+══════════════════════════════════════ */
+let lang = 'en';
+function toggleLang(){
+  lang = lang==='en'?'ar':'en';
+  document.body.classList.toggle('ar', lang==='ar');
+  document.documentElement.lang = lang;
+  document.getElementById('lang-label').textContent = lang==='en'?'العربية':'English';
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    el.textContent = lang==='en'? el.dataset.en : el.dataset.ar;
+  });
+}
+
+/* ══════════════════════════════════════
+   SCROLL REVEAL
+══════════════════════════════════════ */
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      // Animate skill bars
+      if(e.target.querySelector && e.target.querySelector('.skill-fill')){
+        e.target.querySelectorAll('.skill-fill').forEach(b=>{
+          setTimeout(()=>{ b.style.width = b.dataset.width+'%'; }, 300);
+        });
+      }
+    }
+  });
+}, {threshold:0.1});
+revealEls.forEach(el=>observer.observe(el));
+
+// Skill bars separately
+const skillObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.skill-fill').forEach(b=>{
+        setTimeout(()=>{ b.style.width = b.dataset.width+'%'; }, 300);
+      });
+    }
+  });
+},{threshold:0.3});
+document.querySelectorAll('#skills-container').forEach(el=>skillObserver.observe(el));
+
+/* ══════════════════════════════════════
+   IMPACT COUNTER ANIMATION
+══════════════════════════════════════ */
+const impactObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.impact-num').forEach(el=>{
+        const target = parseInt(el.dataset.target);
+        let current = 0;
+        const step = target / 50;
+        const timer = setInterval(()=>{
+          current = Math.min(current + step, target);
+          el.textContent = Math.round(current) + '%';
+          if(current >= target) clearInterval(timer);
+        }, 30);
+      });
+    }
+  });
+},{threshold:0.3});
+document.querySelectorAll('#impact').forEach(el=>impactObserver.observe(el));
+
+/* ══════════════════════════════════════
+   AI TERMINAL ANIMATION
+══════════════════════════════════════ */
+const termLines = [
+  '→ Scanning project requirements...',
+  '→ Generating BOQ from AI template...',
+  '→ Calculating resource allocation...',
+  '→ Report generated: proposal.pdf',
+  '→ Email dispatched to stakeholders.',
+  '→ Dashboard updated in real-time.',
+  '→ Risk analysis: LOW ✓',
+  '→ Timeline optimized: -35% ↓',
+];
+const termEl = document.getElementById('terminal-lines');
+let lineIdx = 0;
+function addTermLine(){
+  const line = document.createElement('div');
+  line.style.color = lineIdx%2===0?'#8ab4cc':'#05ffa1';
+  line.style.opacity = '0';
+  line.style.transition = 'opacity 0.4s';
+  line.textContent = termLines[lineIdx % termLines.length];
+  if(termEl.children.length >= 5) termEl.removeChild(termEl.firstChild);
+  termEl.appendChild(line);
+  setTimeout(()=>line.style.opacity='1', 50);
+  lineIdx++;
+}
+setInterval(addTermLine, 1800);
+addTermLine();
+</script>
+</body>
+</html>
